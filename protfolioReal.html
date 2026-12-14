@@ -1,0 +1,251 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <!-- tells the browser how to interpret text -->
+    <meta charset="UTF-8">
+
+    <!-- Viewport: makes webpage adjust to platform(pc, mobile, etc.) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            background-color: rgba(0, 0, 0, 0.903);
+            color: rgb(237, 232, 232);
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Navigation bar: styles the nav element inside HeadingBox */
+        .HeadingBox nav {
+            background-color: rgba(0, 0, 0, 0.8);
+            display: flex; /* Arranges navigation items horizontally */
+            justify-content: flex-end; /* Pushes navigation items to the right */
+            align-items: center; /* Centers items vertically */
+            gap: 30px; /* Creates spacing between navigation links */
+
+            position: fixed; /* Keeps navigation visible while scrolling */
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 70px;
+            padding: 0 25px;
+            box-sizing: border-box;
+            z-index: 1000; /* Keeps navigation above other content */
+
+            border-radius: 0 0 10px 10px;
+            font-family: Georgia;
+        }
+
+        /* Website name: pushes the name left and links right */
+        .site-name {
+            margin-right: auto;
+            color: white;
+            font-size: 16px;
+        }
+
+        /* Styles links inside the navigation bar */
+        .HeadingBox nav a {
+            color: white;
+            text-decoration: none; /* Removes default underline */
+        }
+
+        /* Changes link color when the mouse hovers over it */
+        .HeadingBox nav a:hover {
+            color: rgb(146, 232, 35);
+        }
+
+        /* Introduction box: contains the main portfolio heading */
+        .Heading-InBox {
+            position:center;
+            background-color: rgba(56, 38, 159, 0.644);
+            color: rgb(249, 249, 249);
+            padding: 10px 10px 20px;
+            border-radius: 20px;
+            margin-top: 90px;
+            text-align: center;
+            
+        }
+
+        /* Main portfolio heading */
+        h1 {
+            color: beige;
+            padding: 5px;
+            text-align: center;
+        }
+
+        /* Section headings: Projects, Leadership, etc. */
+        h2 {
+            text-align: left;
+            font-family: 'Times New Roman';
+            font-size: 20px;
+            color: white;
+            scroll-margin-top: 85px; /* Prevents fixed nav from covering section headings */
+        }
+
+        /* Subheadings */
+        h3 {
+            color: white;
+            text-align: center;
+            font-family: 'Times New Roman';
+            font-size: 15px;
+        }
+
+        /* Paragraph styling */
+        p {
+            color: beige;
+            font-size: 12px;
+        }
+
+        /* Horizontal divider lines between sections */
+        hr {
+            background-color: rgba(217, 30, 214, 0.402);
+            width: 100%;
+            height: 1px;
+            border: none;
+        }
+
+        /* Images: blends image colors with the background */
+        img {
+            mix-blend-mode: screen;
+        }
+        .contact {
+  
+    padding: 0;
+    display: flex;
+    align-items: center;
+    position: relative;
+    left: 240px;
+    right: 100px;
+    top: 0;
+    }
+    h3{
+        text-align: center;
+        font-size:16px;
+    }
+    .certified{
+        background-color:white;
+        color: aliceblue;
+        position: relative;
+        align-items: center;
+    }
+      /* Chess leadership section */
+    .ChessRole {
+            background-color:black;
+            border-radius: 0px;
+            padding: 100px;
+            color:black;
+            position: center;
+            text-align: left;
+            align-items: right;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 800px;
+            padding: 0 25px;
+            box-sizing: border-box;
+            margin-top: 90px;
+    }
+
+    </style>
+</head>
+
+<!-- Anything below head is webpage content and belongs in the body -->
+
+<body>
+
+    <!-- Navigation: links to different sections of the portfolio -->
+    <div class="HeadingBox">
+        <nav>
+
+            <!-- Website name -->
+            <div class="site-name">
+                Mieto<br>Elocho
+            </div>
+
+            <!-- Navigation links: href points to the matching section ID -->
+            <a href="#about-me">About</a>
+            <a href="#Projects">Projects</a>
+            <a href="#Certifications">Certifications</a>
+            <a href="#Leadership">Leadership</a>
+            <a href="#Contact">Contact</a>
+            
+
+        </nav>
+    </div>
+
+    <!-- Introduction box -->
+    <div class="Heading-InBox">
+        <h1>CyberSecurity, Web Development, and Artificial Intelligence Enthusiast</h1>
+        <h3>Computer Engineering Student | Philosophy Minor</h3>
+    </div>
+
+    <!-- Projects section -->
+    <h2 id="Projects">Projects</h2>
+    <h3>Portfolio Website</h3>
+  
+
+    <!-- Certifications section -->
+    <h2 id="Certifications">Certifications</h2>
+    <h3>Google Cybersecurity Certification</h3>
+
+   
+    
+
+    <!-- Leadership section -->
+     <div class="ChessRole">
+     <h2 id="Leadership">Leadership</h2>
+        <!-- Leadership position and dates -->
+        <h3>Chess Club President</h3>
+        <!-- Description of responsibilities -->
+        <p>
+            Promote the game of chess within the school community
+            and foster a welcoming environment for players of all skill levels.
+        </p>
+
+        <!-- Chess club image -->
+        <img src="SouthernChess.png"
+             alt="Chess Club"
+             width="350"
+             height="350">
+        <h3>Chess Ambassador</h3>
+        <p>
+            Helped organize tournaments and events such as the Collegiate Chess League.
+        </p>
+        <a href="https://www.collegiatechessleague.com/">
+            <p>CCL.</p>
+        </a>
+        <img src="CCL_real.jpg"
+             alt="Chess Club"
+             width="200"
+             height="200">
+    </div>
+
+    
+    <!-- About Me section -->
+    <h2 id="about-me">About</h2>
+
+
+    <p>Computer Engineering Student | Philosophy Minor</p>
+
+    <!-- Contact section -->
+    <div class="contact">
+    <p1 id="Contact">Contact</p1>
+    <br>
+    
+
+    <!-- LinkedIn profile link containing a clickable image -->
+    <a href="https://www.linkedin.com/in/mieto-elocho/">
+        <img src="Linke Background Removed.png"
+             alt="Mieto Elocho on LinkedIn"
+             width="50"
+             height="50">
+             
+    
+    </a>
+    </div>
+
+    
+
+</body>
+</html>
